@@ -2,7 +2,7 @@ spring:
   application:
     name: productor-ubicaciones
   kafka:
-    bootstrap-servers: 18.211.29.243:29092
+    bootstrap-servers: 54.85.193.251:29092
     producer:
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
       value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
